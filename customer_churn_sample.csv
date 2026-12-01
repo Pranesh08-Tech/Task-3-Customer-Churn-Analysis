@@ -1,0 +1,501 @@
+customer_id,tenure_months,contract_type,internet_service,payment_method,support_calls_90d,monthly_usage_gb,monthly_charges,discount_applied,signup_date,churn
+CU0001,7,One year,Fiber optic,Electronic check,1,114.5,101.03,No,2024-08-04,No
+CU0002,56,Two year,Fiber optic,Electronic check,2,31.1,48.66,No,2020-09-10,Yes
+CU0003,48,Month-to-month,Fiber optic,Electronic check,1,95.5,77.11,No,2021-04-05,No
+CU0004,32,Month-to-month,Fiber optic,Bank transfer,3,108.7,87.64,No,2022-09-04,Yes
+CU0005,32,Month-to-month,DSL,Electronic check,0,48.9,89.13,No,2020-03-24,Yes
+CU0006,62,One year,Fiber optic,Mailed check,0,85.3,104.02,No,2022-03-24,No
+CU0007,7,One year,Fiber optic,Bank transfer,0,80.9,90.25,No,2025-03-25,No
+CU0008,51,Month-to-month,No internet,Bank transfer,0,149.5,56.88,No,2025-05-30,Yes
+CU0009,15,Month-to-month,Fiber optic,Credit card,0,152.4,85.41,No,2025-01-05,Yes
+CU0010,7,One year,Fiber optic,Mailed check,1,26.7,69.18,No,2021-11-11,No
+CU0011,38,Month-to-month,DSL,Electronic check,0,172.3,66.25,Yes,2020-05-16,Yes
+CU0012,71,Two year,Fiber optic,Credit card,3,53.0,84.42,No,2024-09-07,No
+CU0013,53,Month-to-month,Fiber optic,Electronic check,3,119.3,83.24,No,2022-02-22,No
+CU0014,55,Month-to-month,Fiber optic,Mailed check,1,119.0,42.52,No,2024-04-21,Yes
+CU0015,52,Two year,No internet,Credit card,1,50.2,35.26,Yes,2020-09-07,No
+CU0016,57,Month-to-month,Fiber optic,Bank transfer,1,102.3,85.24,No,2023-11-03,No
+CU0017,37,Month-to-month,Fiber optic,Electronic check,0,81.2,77.81,No,2023-05-16,Yes
+CU0018,10,Month-to-month,Fiber optic,Mailed check,0,104.4,78.57,No,2025-04-16,Yes
+CU0019,61,Month-to-month,Fiber optic,Credit card,2,93.1,94.74,Yes,2020-08-02,Yes
+CU0020,33,Month-to-month,DSL,Credit card,1,126.9,48.26,No,2022-05-06,Yes
+CU0021,37,Month-to-month,Fiber optic,Mailed check,1,87.6,48.18,No,2025-09-09,No
+CU0022,27,Month-to-month,DSL,Credit card,0,79.1,64.34,No,2022-03-29,No
+CU0023,14,Month-to-month,DSL,Credit card,2,123.4,88.81,No,2023-10-13,No
+CU0024,67,One year,DSL,Credit card,1,105.3,109.13,Yes,2020-12-03,No
+CU0025,57,One year,Fiber optic,Electronic check,2,110.6,101.21,No,2024-03-09,No
+CU0026,47,Month-to-month,DSL,Electronic check,1,61.7,39.7,Yes,2021-08-02,No
+CU0027,29,Month-to-month,DSL,Electronic check,3,48.4,66.89,No,2023-04-16,No
+CU0028,60,Month-to-month,Fiber optic,Electronic check,1,65.1,89.65,No,2025-01-21,Yes
+CU0029,40,Two year,DSL,Mailed check,0,63.3,75.91,No,2023-10-20,No
+CU0030,32,Two year,DSL,Credit card,0,112.5,83.86,Yes,2022-09-23,No
+CU0031,33,Month-to-month,Fiber optic,Electronic check,2,119.2,63.82,Yes,2021-02-03,Yes
+CU0032,17,Month-to-month,No internet,Credit card,3,79.6,45.43,Yes,2021-12-17,Yes
+CU0033,7,Month-to-month,Fiber optic,Credit card,3,135.1,93.25,Yes,2024-11-18,No
+CU0034,40,Month-to-month,DSL,Bank transfer,2,132.9,90.16,No,2021-03-29,No
+CU0035,64,One year,No internet,Mailed check,0,93.5,26.27,Yes,2023-10-10,No
+CU0036,5,Month-to-month,Fiber optic,Mailed check,1,56.2,76.41,No,2022-10-15,No
+CU0037,62,Month-to-month,DSL,Credit card,2,140.1,18.0,Yes,2021-11-04,No
+CU0038,60,Month-to-month,Fiber optic,Electronic check,2,82.9,70.33,Yes,2024-02-13,No
+CU0039,20,Month-to-month,DSL,Credit card,0,89.4,60.46,No,2022-01-30,No
+CU0040,46,Month-to-month,DSL,Credit card,0,73.1,49.57,No,2021-08-25,Yes
+CU0041,12,Two year,Fiber optic,Credit card,0,53.9,87.64,No,2023-01-16,No
+CU0042,55,Month-to-month,Fiber optic,Bank transfer,2,33.6,82.77,No,2024-05-10,No
+CU0043,51,Two year,Fiber optic,Credit card,0,107.2,34.3,No,2024-12-19,No
+CU0044,26,Month-to-month,Fiber optic,Electronic check,1,57.6,88.74,No,2023-08-15,No
+CU0045,5,Two year,Fiber optic,Electronic check,1,192.1,63.58,Yes,2023-10-22,No
+CU0046,70,Two year,Fiber optic,Credit card,1,47.0,94.69,No,2024-07-11,No
+CU0047,33,Two year,Fiber optic,Electronic check,1,41.0,55.8,No,2021-07-19,No
+CU0048,65,One year,Fiber optic,Electronic check,1,102.9,84.66,No,2021-06-10,No
+CU0049,49,One year,DSL,Bank transfer,5,138.5,65.77,Yes,2022-10-13,Yes
+CU0050,57,One year,DSL,Credit card,1,87.3,78.67,No,2023-08-18,No
+CU0051,55,One year,DSL,Electronic check,0,105.0,74.74,No,2023-09-18,No
+CU0052,15,Month-to-month,Fiber optic,Credit card,4,20.5,78.39,Yes,2020-11-18,Yes
+CU0053,27,Month-to-month,No internet,Bank transfer,2,61.3,18.0,No,2024-06-27,No
+CU0054,34,Month-to-month,DSL,Electronic check,2,47.4,39.5,Yes,2022-02-02,No
+CU0055,36,Two year,Fiber optic,Bank transfer,5,18.7,71.15,No,2025-01-16,No
+CU0056,4,Month-to-month,Fiber optic,Mailed check,1,89.1,83.82,Yes,2024-03-01,Yes
+CU0057,40,Month-to-month,DSL,Credit card,2,6.5,58.62,No,2025-08-26,Yes
+CU0058,12,One year,Fiber optic,Bank transfer,2,38.7,97.75,Yes,2023-08-19,No
+CU0059,54,Month-to-month,DSL,Electronic check,1,66.2,65.86,No,2023-01-12,No
+CU0060,50,Month-to-month,No internet,Mailed check,0,55.9,22.77,Yes,2021-01-29,Yes
+CU0061,67,Month-to-month,Fiber optic,Credit card,2,98.9,77.88,No,2022-04-17,No
+CU0062,54,Month-to-month,Fiber optic,Mailed check,2,95.7,88.97,Yes,2024-12-07,No
+CU0063,27,Month-to-month,No internet,Credit card,1,116.3,51.15,No,2022-03-13,No
+CU0064,70,Month-to-month,DSL,Electronic check,1,111.3,113.32,Yes,2020-04-22,Yes
+CU0065,30,Month-to-month,Fiber optic,Electronic check,0,124.9,69.28,Yes,2021-05-29,No
+CU0066,24,Month-to-month,No internet,Bank transfer,0,84.9,42.38,Yes,2023-06-03,No
+CU0067,66,Month-to-month,No internet,Credit card,1,95.6,53.37,Yes,2023-08-14,No
+CU0068,27,One year,DSL,Electronic check,1,102.9,71.48,Yes,2025-08-28,No
+CU0069,6,Month-to-month,DSL,Bank transfer,1,90.0,60.99,No,2025-05-15,No
+CU0070,34,Two year,Fiber optic,Mailed check,1,71.1,49.92,No,2023-01-21,No
+CU0071,58,Two year,Fiber optic,Credit card,2,73.4,72.76,Yes,2023-03-10,No
+CU0072,14,Month-to-month,DSL,Credit card,0,56.4,48.38,No,2024-08-08,No
+CU0073,34,Month-to-month,Fiber optic,Electronic check,2,99.8,46.01,No,2020-04-12,No
+CU0074,10,Month-to-month,DSL,Bank transfer,0,81.7,54.5,Yes,2023-06-03,Yes
+CU0075,50,Two year,DSL,Electronic check,4,61.8,48.96,No,2022-09-22,No
+CU0076,35,One year,Fiber optic,Mailed check,1,61.8,96.84,Yes,2024-07-02,No
+CU0077,24,One year,DSL,Credit card,1,42.6,85.22,Yes,2024-08-07,No
+CU0078,17,Month-to-month,Fiber optic,Credit card,0,119.3,64.11,No,2023-10-08,Yes
+CU0079,41,One year,No internet,Electronic check,1,87.8,38.27,No,2023-10-12,No
+CU0080,49,Month-to-month,Fiber optic,Electronic check,0,54.8,43.12,No,2023-12-22,No
+CU0081,68,One year,DSL,Bank transfer,2,113.3,61.12,No,2023-05-03,No
+CU0082,32,Month-to-month,DSL,Credit card,3,65.4,80.78,No,2021-04-23,No
+CU0083,12,One year,Fiber optic,Credit card,2,35.8,102.15,Yes,2021-08-20,No
+CU0084,60,Two year,DSL,Mailed check,0,120.7,56.31,No,2024-04-06,No
+CU0085,46,Month-to-month,DSL,Mailed check,0,66.2,95.14,Yes,2023-07-22,Yes
+CU0086,51,One year,DSL,Mailed check,1,70.7,38.65,Yes,2021-05-14,No
+CU0087,8,Month-to-month,DSL,Electronic check,0,86.4,44.55,Yes,2025-01-17,No
+CU0088,23,One year,No internet,Credit card,2,125.0,59.61,No,2025-08-21,No
+CU0089,56,Month-to-month,Fiber optic,Mailed check,1,85.7,120.76,No,2023-08-07,No
+CU0090,60,Two year,DSL,Credit card,2,43.0,82.86,Yes,2021-04-23,No
+CU0091,32,Month-to-month,Fiber optic,Electronic check,5,104.0,83.11,No,2025-05-24,Yes
+CU0092,58,Two year,DSL,Bank transfer,3,68.0,23.71,No,2021-05-12,No
+CU0093,61,One year,DSL,Credit card,1,151.1,27.51,No,2022-06-27,No
+CU0094,28,One year,Fiber optic,Credit card,1,85.0,86.85,Yes,2024-12-08,No
+CU0095,65,One year,Fiber optic,Mailed check,3,6.8,76.12,No,2022-12-29,Yes
+CU0096,21,One year,No internet,Credit card,2,97.5,19.67,Yes,2021-05-25,No
+CU0097,18,Two year,Fiber optic,Credit card,1,153.1,85.44,No,2020-06-17,No
+CU0098,50,Month-to-month,DSL,Credit card,0,140.2,74.53,Yes,2022-01-27,Yes
+CU0099,46,One year,Fiber optic,Credit card,3,149.1,104.78,Yes,2023-11-12,No
+CU0100,11,Month-to-month,No internet,Electronic check,3,49.3,47.01,No,2024-02-09,Yes
+CU0101,60,One year,Fiber optic,Bank transfer,2,116.9,111.02,Yes,2021-04-13,No
+CU0102,15,Month-to-month,Fiber optic,Bank transfer,2,59.7,84.18,Yes,2020-11-29,No
+CU0103,58,One year,DSL,Electronic check,0,92.9,69.46,No,2024-01-13,No
+CU0104,1,One year,No internet,Electronic check,1,40.4,67.41,Yes,2020-11-30,Yes
+CU0105,58,Month-to-month,Fiber optic,Mailed check,0,62.4,62.47,No,2020-05-14,Yes
+CU0106,57,Month-to-month,Fiber optic,Electronic check,2,61.3,145.92,No,2022-10-18,Yes
+CU0107,57,One year,DSL,Credit card,2,116.4,80.26,Yes,2023-04-13,No
+CU0108,48,One year,No internet,Credit card,3,113.0,52.38,No,2021-05-26,No
+CU0109,34,Month-to-month,Fiber optic,Bank transfer,0,94.7,95.55,Yes,2021-03-19,No
+CU0110,51,One year,DSL,Electronic check,2,37.7,113.3,No,2021-05-09,No
+CU0111,20,Two year,DSL,Bank transfer,0,74.1,89.44,Yes,2021-12-20,No
+CU0112,57,Month-to-month,DSL,Credit card,1,58.9,36.69,Yes,2020-01-20,No
+CU0113,41,Month-to-month,DSL,Bank transfer,1,115.4,102.88,No,2020-01-25,No
+CU0114,34,Month-to-month,DSL,Electronic check,1,126.2,64.5,No,2022-02-16,No
+CU0115,37,One year,Fiber optic,Credit card,1,122.0,86.36,No,2020-02-11,No
+CU0116,41,Month-to-month,No internet,Credit card,0,58.6,18.0,No,2021-10-30,No
+CU0117,3,One year,No internet,Electronic check,1,5.0,55.58,No,2023-05-04,No
+CU0118,11,One year,DSL,Electronic check,1,23.2,57.67,No,2020-03-06,No
+CU0119,18,Month-to-month,Fiber optic,Electronic check,0,134.8,86.2,No,2023-07-21,Yes
+CU0120,9,Two year,Fiber optic,Electronic check,0,71.0,77.75,No,2023-07-28,No
+CU0121,32,One year,DSL,Electronic check,1,58.7,114.35,No,2023-04-19,No
+CU0122,49,Month-to-month,Fiber optic,Mailed check,2,142.5,127.61,No,2023-08-08,Yes
+CU0123,48,Month-to-month,No internet,Credit card,1,129.3,45.02,No,2024-08-26,No
+CU0124,34,Month-to-month,Fiber optic,Bank transfer,1,85.9,85.41,No,2020-05-28,No
+CU0125,62,Month-to-month,DSL,Mailed check,1,74.7,63.78,Yes,2020-12-20,No
+CU0126,41,Month-to-month,No internet,Electronic check,2,80.4,68.33,No,2021-10-27,Yes
+CU0127,6,Two year,Fiber optic,Bank transfer,2,93.0,76.76,No,2023-12-16,No
+CU0128,56,Month-to-month,Fiber optic,Mailed check,4,141.0,74.73,No,2025-01-06,No
+CU0129,42,Month-to-month,DSL,Bank transfer,1,99.8,93.53,No,2025-04-13,Yes
+CU0130,46,One year,DSL,Credit card,0,110.4,60.16,No,2023-05-07,No
+CU0131,41,One year,Fiber optic,Credit card,2,125.9,83.17,No,2022-05-11,Yes
+CU0132,40,Two year,DSL,Electronic check,2,44.1,37.21,No,2022-05-15,Yes
+CU0133,7,One year,No internet,Credit card,2,111.4,59.49,Yes,2020-05-05,No
+CU0134,41,Month-to-month,Fiber optic,Mailed check,0,74.7,126.7,No,2022-09-03,No
+CU0135,58,Month-to-month,Fiber optic,Mailed check,0,5.0,99.87,No,2022-12-12,Yes
+CU0136,22,Two year,Fiber optic,Electronic check,1,10.5,116.16,Yes,2021-03-13,No
+CU0137,44,One year,Fiber optic,Bank transfer,1,49.4,65.39,Yes,2024-05-31,No
+CU0138,3,Two year,Fiber optic,Electronic check,2,103.6,89.2,Yes,2024-08-31,No
+CU0139,26,Month-to-month,Fiber optic,Mailed check,1,89.0,63.25,No,2021-09-26,No
+CU0140,32,Two year,DSL,Electronic check,2,91.5,66.99,No,2025-04-03,No
+CU0141,71,One year,Fiber optic,Mailed check,1,153.3,100.99,No,2020-08-12,Yes
+CU0142,16,Month-to-month,No internet,Bank transfer,1,40.6,46.24,No,2025-03-27,No
+CU0143,20,One year,Fiber optic,Electronic check,1,84.0,52.92,No,2024-05-31,Yes
+CU0144,30,One year,Fiber optic,Electronic check,1,95.7,55.07,No,2021-04-15,No
+CU0145,72,Month-to-month,DSL,Bank transfer,1,59.2,41.61,No,2023-09-27,Yes
+CU0146,62,Month-to-month,No internet,Electronic check,1,86.0,54.81,No,2021-10-14,No
+CU0147,3,Two year,Fiber optic,Credit card,1,29.0,129.41,No,2024-08-06,No
+CU0148,17,Month-to-month,Fiber optic,Mailed check,1,134.3,113.97,No,2020-12-03,No
+CU0149,60,Month-to-month,Fiber optic,Credit card,2,61.1,42.29,No,2021-05-29,Yes
+CU0150,5,Month-to-month,DSL,Credit card,2,156.1,103.26,No,2021-10-07,No
+CU0151,62,Month-to-month,Fiber optic,Credit card,2,83.9,104.6,No,2021-02-23,No
+CU0152,21,Two year,Fiber optic,Electronic check,1,121.0,50.0,No,2021-11-29,No
+CU0153,67,One year,Fiber optic,Mailed check,0,83.1,77.33,Yes,2023-06-19,No
+CU0154,22,Month-to-month,DSL,Electronic check,1,83.9,96.1,No,2023-08-22,No
+CU0155,32,Two year,No internet,Electronic check,4,64.6,56.11,Yes,2023-03-09,No
+CU0156,48,Two year,DSL,Electronic check,2,89.2,43.2,No,2021-02-02,No
+CU0157,10,Month-to-month,DSL,Mailed check,2,96.1,85.44,No,2021-03-01,No
+CU0158,41,Two year,Fiber optic,Electronic check,1,57.6,36.97,No,2025-04-14,Yes
+CU0159,37,Month-to-month,Fiber optic,Mailed check,1,80.6,79.1,No,2021-06-11,No
+CU0160,57,Two year,Fiber optic,Bank transfer,0,63.6,109.04,Yes,2020-08-04,No
+CU0161,72,One year,DSL,Bank transfer,0,165.5,72.4,No,2022-08-11,No
+CU0162,48,One year,No internet,Mailed check,0,81.9,33.02,No,2020-01-15,No
+CU0163,30,Month-to-month,No internet,Bank transfer,1,139.1,63.57,No,2021-12-20,Yes
+CU0164,30,Two year,No internet,Mailed check,1,78.2,65.44,Yes,2024-11-30,No
+CU0165,31,Month-to-month,No internet,Electronic check,1,94.1,72.82,Yes,2021-07-15,No
+CU0166,59,Month-to-month,No internet,Bank transfer,1,38.8,63.24,No,2024-01-17,Yes
+CU0167,24,Month-to-month,Fiber optic,Credit card,0,69.4,107.79,No,2022-10-25,No
+CU0168,13,One year,Fiber optic,Credit card,0,92.4,100.12,No,2022-01-16,Yes
+CU0169,25,Month-to-month,Fiber optic,Mailed check,0,140.5,89.84,Yes,2023-10-21,No
+CU0170,2,Two year,DSL,Mailed check,4,92.8,73.97,No,2023-06-04,Yes
+CU0171,8,One year,Fiber optic,Bank transfer,1,133.4,78.78,No,2021-10-30,No
+CU0172,7,Month-to-month,DSL,Credit card,3,107.4,45.33,Yes,2021-04-14,No
+CU0173,56,Month-to-month,DSL,Credit card,2,142.0,50.98,No,2025-04-09,No
+CU0174,53,Month-to-month,DSL,Credit card,1,82.9,65.8,No,2020-12-19,No
+CU0175,51,One year,Fiber optic,Credit card,2,168.7,89.31,No,2025-07-07,No
+CU0176,34,One year,Fiber optic,Credit card,1,68.0,115.7,No,2022-09-16,No
+CU0177,52,Month-to-month,Fiber optic,Electronic check,4,58.2,83.08,No,2025-09-24,Yes
+CU0178,12,Two year,DSL,Electronic check,1,42.6,94.08,No,2022-01-11,No
+CU0179,65,Month-to-month,DSL,Bank transfer,0,166.6,95.74,Yes,2023-04-02,No
+CU0180,37,One year,DSL,Credit card,1,113.7,66.91,Yes,2023-07-15,No
+CU0181,68,Two year,Fiber optic,Mailed check,1,73.3,97.08,Yes,2021-12-12,No
+CU0182,11,One year,Fiber optic,Bank transfer,1,128.7,78.64,No,2021-04-03,No
+CU0183,36,One year,Fiber optic,Electronic check,2,109.1,113.09,No,2022-12-28,No
+CU0184,51,Two year,DSL,Electronic check,1,153.8,85.99,Yes,2023-10-24,No
+CU0185,36,Month-to-month,DSL,Electronic check,0,30.8,45.81,Yes,2021-07-02,Yes
+CU0186,33,Month-to-month,Fiber optic,Mailed check,1,75.7,87.55,No,2024-05-29,No
+CU0187,12,Month-to-month,No internet,Electronic check,1,68.8,80.26,No,2023-09-03,Yes
+CU0188,28,Month-to-month,Fiber optic,Credit card,2,15.9,80.01,No,2020-12-15,Yes
+CU0189,18,One year,No internet,Mailed check,4,122.1,53.85,No,2025-05-25,No
+CU0190,22,One year,Fiber optic,Mailed check,1,75.5,96.01,No,2020-04-02,No
+CU0191,50,Two year,Fiber optic,Electronic check,2,110.9,61.19,No,2023-10-04,No
+CU0192,46,Month-to-month,DSL,Electronic check,1,167.6,83.24,No,2022-07-12,No
+CU0193,44,One year,Fiber optic,Electronic check,2,72.6,53.34,No,2023-10-04,No
+CU0194,27,Month-to-month,Fiber optic,Electronic check,2,70.3,70.24,No,2024-06-13,No
+CU0195,70,Month-to-month,Fiber optic,Electronic check,1,89.2,107.67,No,2023-12-14,No
+CU0196,7,One year,Fiber optic,Credit card,1,119.6,91.85,Yes,2023-09-28,No
+CU0197,25,Two year,DSL,Mailed check,2,65.2,65.3,No,2024-10-31,No
+CU0198,9,One year,DSL,Credit card,1,62.9,81.82,No,2024-01-13,No
+CU0199,25,Month-to-month,No internet,Bank transfer,2,122.0,42.68,No,2024-09-04,Yes
+CU0200,70,One year,Fiber optic,Electronic check,0,98.3,84.28,No,2022-04-25,No
+CU0201,27,Month-to-month,DSL,Bank transfer,3,13.4,86.45,No,2021-03-01,No
+CU0202,66,Two year,Fiber optic,Bank transfer,1,42.1,68.0,No,2021-05-08,No
+CU0203,36,One year,Fiber optic,Mailed check,0,137.5,84.89,No,2023-07-09,No
+CU0204,51,Month-to-month,Fiber optic,Mailed check,3,99.1,77.13,No,2023-01-21,No
+CU0205,33,Month-to-month,No internet,Electronic check,1,58.3,18.0,No,2020-06-11,Yes
+CU0206,20,Month-to-month,No internet,Electronic check,0,79.0,23.75,Yes,2021-03-05,Yes
+CU0207,56,Two year,DSL,Electronic check,1,85.5,106.5,No,2025-07-24,No
+CU0208,70,Month-to-month,DSL,Credit card,1,110.8,80.46,No,2024-03-05,No
+CU0209,19,One year,DSL,Mailed check,0,37.5,42.88,No,2024-05-04,No
+CU0210,57,One year,DSL,Credit card,1,55.6,38.11,No,2021-02-17,No
+CU0211,19,One year,DSL,Bank transfer,1,94.6,69.53,No,2020-05-14,No
+CU0212,52,Month-to-month,Fiber optic,Credit card,3,81.5,118.35,No,2021-09-03,No
+CU0213,57,Two year,Fiber optic,Electronic check,1,105.0,79.89,No,2024-12-04,No
+CU0214,33,Month-to-month,Fiber optic,Electronic check,1,42.0,112.75,No,2022-11-29,No
+CU0215,54,One year,No internet,Bank transfer,0,97.5,51.74,No,2024-07-05,No
+CU0216,20,One year,DSL,Bank transfer,1,123.2,82.37,Yes,2022-10-19,No
+CU0217,6,One year,No internet,Credit card,1,102.0,18.0,No,2022-10-26,No
+CU0218,7,Two year,Fiber optic,Electronic check,0,89.9,104.63,No,2023-06-15,No
+CU0219,33,Month-to-month,DSL,Bank transfer,1,81.6,64.63,No,2025-07-06,Yes
+CU0220,65,Month-to-month,Fiber optic,Electronic check,1,55.8,102.99,No,2022-07-07,Yes
+CU0221,10,Month-to-month,Fiber optic,Mailed check,2,82.5,66.09,No,2023-06-05,Yes
+CU0222,33,Month-to-month,Fiber optic,Electronic check,4,129.1,87.9,No,2025-04-14,Yes
+CU0223,51,Month-to-month,Fiber optic,Electronic check,3,80.8,91.74,No,2022-02-20,Yes
+CU0224,15,Month-to-month,No internet,Credit card,0,53.9,40.61,No,2024-10-29,Yes
+CU0225,52,Month-to-month,Fiber optic,Credit card,1,67.8,92.9,No,2023-01-28,No
+CU0226,23,Month-to-month,DSL,Credit card,3,92.0,66.14,Yes,2025-01-20,Yes
+CU0227,59,Month-to-month,Fiber optic,Credit card,3,71.9,69.72,No,2022-09-09,Yes
+CU0228,42,One year,Fiber optic,Mailed check,1,102.0,119.32,No,2023-08-14,No
+CU0229,40,One year,DSL,Credit card,1,103.3,95.08,No,2021-11-09,No
+CU0230,13,Month-to-month,Fiber optic,Credit card,2,116.1,67.26,No,2023-08-26,Yes
+CU0231,34,Month-to-month,No internet,Credit card,0,134.8,56.51,No,2021-11-16,Yes
+CU0232,62,Month-to-month,DSL,Electronic check,1,119.9,55.66,No,2023-07-03,Yes
+CU0233,2,One year,DSL,Credit card,0,52.3,45.94,Yes,2024-07-14,No
+CU0234,55,Month-to-month,Fiber optic,Electronic check,0,53.4,106.74,No,2022-07-02,Yes
+CU0235,36,Month-to-month,Fiber optic,Bank transfer,2,82.3,46.51,No,2022-06-20,Yes
+CU0236,52,Month-to-month,No internet,Electronic check,2,69.2,64.39,Yes,2021-11-07,No
+CU0237,48,Month-to-month,Fiber optic,Mailed check,1,45.2,78.44,Yes,2024-03-13,No
+CU0238,32,Month-to-month,Fiber optic,Credit card,1,69.5,79.35,No,2023-05-28,Yes
+CU0239,23,One year,Fiber optic,Mailed check,1,68.4,93.01,No,2022-12-20,No
+CU0240,46,One year,DSL,Credit card,0,61.5,84.79,No,2020-02-23,No
+CU0241,11,One year,DSL,Electronic check,3,73.9,53.82,Yes,2020-08-19,No
+CU0242,43,One year,DSL,Bank transfer,1,126.2,87.79,No,2020-01-16,No
+CU0243,7,One year,DSL,Bank transfer,1,92.0,74.49,No,2024-11-20,Yes
+CU0244,47,Month-to-month,Fiber optic,Bank transfer,1,171.5,56.37,No,2024-11-23,Yes
+CU0245,46,One year,No internet,Credit card,2,91.0,40.26,No,2020-05-22,No
+CU0246,7,Month-to-month,Fiber optic,Bank transfer,1,74.8,114.39,Yes,2020-04-07,No
+CU0247,55,Month-to-month,DSL,Mailed check,1,85.1,108.89,No,2024-06-29,No
+CU0248,30,One year,Fiber optic,Bank transfer,0,94.0,99.78,Yes,2023-01-07,No
+CU0249,57,Month-to-month,No internet,Electronic check,3,100.2,18.0,No,2021-10-10,No
+CU0250,3,Month-to-month,Fiber optic,Bank transfer,0,157.7,94.79,Yes,2023-07-15,Yes
+CU0251,13,One year,Fiber optic,Bank transfer,1,55.4,102.72,No,2021-05-11,No
+CU0252,36,Two year,Fiber optic,Mailed check,0,115.1,99.97,No,2021-02-20,No
+CU0253,14,Two year,Fiber optic,Credit card,1,92.3,101.27,No,2022-02-10,No
+CU0254,24,Month-to-month,Fiber optic,Credit card,0,30.0,91.99,No,2025-02-24,Yes
+CU0255,48,Month-to-month,DSL,Bank transfer,2,112.0,70.41,No,2024-05-30,No
+CU0256,11,One year,Fiber optic,Credit card,2,129.4,70.62,Yes,2021-02-03,No
+CU0257,49,Month-to-month,No internet,Bank transfer,2,55.0,18.0,Yes,2023-03-25,No
+CU0258,8,Two year,Fiber optic,Credit card,1,84.7,91.47,No,2025-01-31,No
+CU0259,13,Month-to-month,DSL,Electronic check,0,24.6,76.09,No,2025-06-21,No
+CU0260,43,Month-to-month,Fiber optic,Bank transfer,0,40.9,96.27,No,2024-05-21,Yes
+CU0261,58,Month-to-month,DSL,Electronic check,0,121.7,42.57,No,2020-09-27,Yes
+CU0262,13,Two year,DSL,Electronic check,1,68.7,86.19,No,2021-05-20,No
+CU0263,22,Month-to-month,Fiber optic,Bank transfer,1,46.2,129.2,No,2021-04-04,Yes
+CU0264,67,Month-to-month,No internet,Bank transfer,2,93.0,45.73,No,2020-11-12,Yes
+CU0265,72,Month-to-month,Fiber optic,Mailed check,0,66.7,82.64,No,2021-01-03,No
+CU0266,42,Month-to-month,Fiber optic,Electronic check,0,68.5,90.8,No,2021-10-26,Yes
+CU0267,33,Month-to-month,DSL,Electronic check,1,110.9,116.71,No,2023-03-12,Yes
+CU0268,25,One year,DSL,Mailed check,1,44.3,49.48,No,2022-04-15,No
+CU0269,45,Month-to-month,Fiber optic,Electronic check,2,53.3,88.47,No,2022-06-02,Yes
+CU0270,43,Two year,Fiber optic,Electronic check,1,90.4,66.41,No,2021-05-31,No
+CU0271,22,Two year,No internet,Electronic check,1,118.9,31.97,No,2020-11-13,No
+CU0272,2,Month-to-month,DSL,Credit card,3,128.3,70.91,Yes,2025-09-28,Yes
+CU0273,11,Month-to-month,No internet,Mailed check,0,61.7,73.64,No,2023-06-11,No
+CU0274,70,One year,DSL,Bank transfer,1,117.8,111.62,No,2021-04-27,No
+CU0275,31,Month-to-month,DSL,Bank transfer,1,57.6,81.86,No,2024-08-27,No
+CU0276,35,Month-to-month,Fiber optic,Electronic check,1,148.9,75.71,No,2024-10-10,Yes
+CU0277,34,Two year,No internet,Electronic check,0,45.3,98.84,Yes,2025-07-23,No
+CU0278,57,Two year,Fiber optic,Credit card,1,131.5,74.59,Yes,2020-11-30,No
+CU0279,5,One year,DSL,Electronic check,2,62.0,59.44,Yes,2023-09-05,No
+CU0280,6,Month-to-month,Fiber optic,Electronic check,2,155.5,44.95,No,2025-08-20,No
+CU0281,20,One year,DSL,Electronic check,0,105.7,102.71,Yes,2024-08-21,No
+CU0282,36,One year,DSL,Electronic check,0,49.4,93.3,No,2021-04-18,No
+CU0283,49,Month-to-month,DSL,Credit card,0,66.7,125.19,No,2025-02-18,No
+CU0284,36,One year,No internet,Bank transfer,2,112.3,18.0,No,2022-06-04,No
+CU0285,32,Month-to-month,Fiber optic,Electronic check,1,121.8,116.08,Yes,2022-10-23,Yes
+CU0286,68,Month-to-month,DSL,Credit card,2,82.5,73.54,No,2023-03-18,No
+CU0287,12,Month-to-month,Fiber optic,Bank transfer,0,86.6,101.73,Yes,2024-06-07,No
+CU0288,42,Month-to-month,Fiber optic,Bank transfer,2,111.5,47.75,No,2020-09-09,No
+CU0289,40,Month-to-month,Fiber optic,Bank transfer,0,89.6,116.3,Yes,2023-02-06,No
+CU0290,35,Two year,Fiber optic,Credit card,0,39.7,101.3,Yes,2024-09-11,No
+CU0291,59,Two year,Fiber optic,Bank transfer,2,56.5,83.14,Yes,2023-02-25,No
+CU0292,20,One year,DSL,Electronic check,3,93.2,86.19,No,2021-07-30,No
+CU0293,69,Two year,DSL,Credit card,1,127.5,55.16,Yes,2020-04-28,No
+CU0294,24,Two year,DSL,Electronic check,2,141.6,59.25,No,2023-02-27,No
+CU0295,40,Month-to-month,Fiber optic,Credit card,2,112.3,73.8,No,2024-01-17,Yes
+CU0296,38,Month-to-month,Fiber optic,Credit card,1,95.1,43.24,No,2023-02-28,No
+CU0297,62,Month-to-month,Fiber optic,Electronic check,0,111.2,102.96,Yes,2025-08-18,Yes
+CU0298,32,Month-to-month,DSL,Bank transfer,1,61.7,98.22,Yes,2023-06-19,No
+CU0299,21,One year,No internet,Electronic check,1,79.6,28.57,No,2022-12-03,No
+CU0300,2,Month-to-month,Fiber optic,Electronic check,0,56.2,91.66,Yes,2020-04-26,Yes
+CU0301,27,Month-to-month,DSL,Electronic check,1,41.3,66.16,No,2023-03-19,No
+CU0302,60,Month-to-month,Fiber optic,Credit card,2,96.7,91.22,No,2020-12-20,Yes
+CU0303,1,Month-to-month,Fiber optic,Electronic check,4,91.5,70.19,No,2024-03-01,Yes
+CU0304,65,Two year,Fiber optic,Credit card,1,109.1,64.56,Yes,2020-12-04,No
+CU0305,40,Month-to-month,Fiber optic,Electronic check,3,104.1,107.15,No,2025-03-19,Yes
+CU0306,11,Month-to-month,DSL,Bank transfer,3,93.5,70.59,Yes,2021-09-26,Yes
+CU0307,22,Month-to-month,No internet,Mailed check,0,104.5,88.49,No,2022-06-30,No
+CU0308,40,Month-to-month,Fiber optic,Credit card,1,83.5,85.02,Yes,2020-10-31,No
+CU0309,23,One year,DSL,Bank transfer,1,99.5,51.63,No,2021-03-18,No
+CU0310,8,Month-to-month,DSL,Mailed check,1,59.6,98.99,No,2025-04-20,Yes
+CU0311,48,Month-to-month,No internet,Mailed check,3,97.9,57.88,Yes,2021-08-18,No
+CU0312,49,Month-to-month,DSL,Bank transfer,2,108.4,87.99,Yes,2022-12-13,No
+CU0313,9,Two year,Fiber optic,Mailed check,1,61.6,110.19,No,2025-08-22,No
+CU0314,21,One year,DSL,Mailed check,1,86.8,57.64,Yes,2023-08-02,No
+CU0315,18,One year,Fiber optic,Bank transfer,2,63.2,81.2,Yes,2020-03-28,No
+CU0316,48,One year,No internet,Credit card,1,66.6,40.23,No,2022-01-20,No
+CU0317,53,One year,Fiber optic,Electronic check,3,45.6,55.6,No,2022-03-23,No
+CU0318,53,Month-to-month,DSL,Electronic check,1,129.3,66.2,Yes,2021-08-03,Yes
+CU0319,68,Month-to-month,Fiber optic,Credit card,3,122.3,113.4,No,2021-05-21,No
+CU0320,56,Month-to-month,Fiber optic,Credit card,0,103.8,89.22,Yes,2022-11-22,No
+CU0321,24,Month-to-month,No internet,Credit card,0,154.0,18.0,No,2022-03-02,No
+CU0322,8,Two year,DSL,Credit card,0,78.4,37.77,Yes,2021-09-10,No
+CU0323,45,Month-to-month,Fiber optic,Credit card,2,191.1,120.63,No,2022-05-17,Yes
+CU0324,66,One year,No internet,Bank transfer,0,77.0,42.01,No,2021-12-22,No
+CU0325,71,Two year,DSL,Electronic check,0,93.9,57.76,Yes,2021-04-25,No
+CU0326,17,Month-to-month,Fiber optic,Electronic check,2,71.1,77.97,Yes,2022-08-08,No
+CU0327,18,Two year,DSL,Bank transfer,2,98.0,39.5,No,2025-06-01,No
+CU0328,3,One year,DSL,Bank transfer,2,114.2,103.31,No,2022-11-28,Yes
+CU0329,11,Two year,DSL,Mailed check,0,81.0,63.35,No,2023-06-08,No
+CU0330,40,Month-to-month,Fiber optic,Mailed check,3,147.2,114.08,No,2025-08-29,No
+CU0331,40,Month-to-month,Fiber optic,Mailed check,0,93.4,85.14,No,2023-07-12,Yes
+CU0332,27,Month-to-month,No internet,Electronic check,2,94.5,75.45,No,2021-04-13,Yes
+CU0333,23,Month-to-month,No internet,Credit card,3,53.2,49.65,No,2022-04-16,No
+CU0334,60,Month-to-month,DSL,Electronic check,0,99.6,90.77,No,2022-10-21,Yes
+CU0335,34,Two year,No internet,Credit card,4,80.3,59.82,No,2022-09-24,Yes
+CU0336,59,One year,DSL,Mailed check,1,63.7,85.71,Yes,2020-11-09,Yes
+CU0337,70,Month-to-month,DSL,Electronic check,0,57.8,79.65,No,2020-08-10,No
+CU0338,23,Month-to-month,DSL,Credit card,0,178.5,66.88,Yes,2022-01-04,No
+CU0339,15,Month-to-month,DSL,Electronic check,1,75.8,114.14,Yes,2025-04-03,No
+CU0340,69,Month-to-month,Fiber optic,Electronic check,0,34.0,64.05,No,2024-02-15,Yes
+CU0341,46,Two year,Fiber optic,Electronic check,1,60.6,84.09,No,2024-11-02,No
+CU0342,21,Month-to-month,DSL,Electronic check,0,83.2,72.33,Yes,2021-01-01,No
+CU0343,45,Month-to-month,Fiber optic,Mailed check,1,104.1,92.85,Yes,2022-05-19,No
+CU0344,38,One year,Fiber optic,Credit card,2,104.4,74.55,No,2023-05-05,No
+CU0345,66,Month-to-month,DSL,Bank transfer,4,108.7,78.92,No,2022-07-01,No
+CU0346,19,Month-to-month,Fiber optic,Bank transfer,2,62.4,80.29,Yes,2022-05-25,No
+CU0347,72,One year,Fiber optic,Electronic check,3,96.9,49.2,Yes,2022-01-25,No
+CU0348,68,One year,DSL,Electronic check,0,54.3,72.21,No,2020-04-18,No
+CU0349,14,Two year,No internet,Bank transfer,1,63.3,19.79,No,2024-12-05,No
+CU0350,12,One year,Fiber optic,Electronic check,1,52.9,45.84,Yes,2025-05-13,No
+CU0351,39,Month-to-month,Fiber optic,Mailed check,0,43.4,87.01,No,2020-06-18,No
+CU0352,4,One year,Fiber optic,Electronic check,1,122.2,94.73,No,2022-05-18,No
+CU0353,22,Two year,DSL,Bank transfer,1,109.1,83.59,No,2022-12-23,No
+CU0354,32,One year,DSL,Bank transfer,1,119.2,84.48,No,2024-07-04,No
+CU0355,70,Two year,Fiber optic,Electronic check,1,86.4,41.48,No,2025-09-03,No
+CU0356,72,One year,DSL,Electronic check,2,112.2,42.06,No,2022-05-24,No
+CU0357,11,Two year,Fiber optic,Mailed check,1,23.4,127.42,No,2024-04-21,No
+CU0358,65,Month-to-month,Fiber optic,Electronic check,0,115.2,60.96,No,2025-05-22,No
+CU0359,7,One year,No internet,Credit card,1,91.2,57.44,No,2024-10-09,No
+CU0360,54,Month-to-month,Fiber optic,Credit card,3,106.9,68.89,No,2021-09-01,No
+CU0361,61,One year,Fiber optic,Electronic check,1,98.3,85.75,No,2024-09-12,No
+CU0362,65,One year,Fiber optic,Bank transfer,0,50.5,70.07,No,2022-05-15,No
+CU0363,17,Two year,DSL,Bank transfer,0,32.6,84.35,No,2020-02-06,Yes
+CU0364,65,Two year,No internet,Credit card,2,60.1,47.01,No,2024-05-12,No
+CU0365,9,Month-to-month,No internet,Bank transfer,3,104.8,34.14,Yes,2024-10-20,Yes
+CU0366,38,One year,Fiber optic,Electronic check,3,109.2,60.9,Yes,2021-12-22,Yes
+CU0367,34,One year,Fiber optic,Electronic check,1,37.1,89.89,No,2022-08-04,No
+CU0368,23,Month-to-month,DSL,Credit card,1,50.7,45.32,No,2022-02-04,Yes
+CU0369,2,Month-to-month,Fiber optic,Mailed check,0,59.7,93.4,No,2020-09-02,Yes
+CU0370,56,Month-to-month,No internet,Electronic check,0,72.5,101.78,No,2025-09-20,No
+CU0371,25,One year,DSL,Electronic check,1,37.3,101.7,Yes,2020-02-17,No
+CU0372,48,Month-to-month,Fiber optic,Credit card,0,35.2,99.8,No,2023-03-12,No
+CU0373,30,Two year,DSL,Bank transfer,1,56.2,70.12,No,2020-02-01,No
+CU0374,27,Month-to-month,Fiber optic,Electronic check,3,88.0,41.35,Yes,2023-12-18,No
+CU0375,64,Two year,Fiber optic,Credit card,1,43.7,54.91,No,2025-03-06,No
+CU0376,7,Month-to-month,DSL,Bank transfer,0,80.9,100.22,Yes,2023-09-13,No
+CU0377,54,One year,DSL,Credit card,3,122.0,54.63,No,2023-06-26,No
+CU0378,54,Month-to-month,DSL,Electronic check,2,39.4,56.62,Yes,2024-10-04,No
+CU0379,28,One year,DSL,Electronic check,0,77.8,68.36,No,2025-08-07,No
+CU0380,19,One year,No internet,Credit card,0,120.9,20.63,No,2024-12-14,No
+CU0381,1,Two year,No internet,Credit card,1,70.4,18.0,Yes,2021-04-30,No
+CU0382,68,Two year,DSL,Mailed check,1,64.9,70.89,Yes,2023-03-28,Yes
+CU0383,69,Month-to-month,Fiber optic,Bank transfer,4,125.7,64.39,Yes,2024-09-15,Yes
+CU0384,18,Month-to-month,DSL,Bank transfer,1,74.3,55.7,No,2021-09-10,No
+CU0385,3,Month-to-month,No internet,Mailed check,5,123.7,26.81,No,2023-11-18,Yes
+CU0386,9,Month-to-month,Fiber optic,Credit card,2,100.0,95.49,No,2020-02-17,Yes
+CU0387,5,One year,Fiber optic,Credit card,1,73.0,78.89,No,2025-01-16,No
+CU0388,60,One year,Fiber optic,Mailed check,1,101.8,80.07,No,2023-07-14,No
+CU0389,65,One year,Fiber optic,Electronic check,0,96.2,97.13,No,2024-04-09,No
+CU0390,12,Two year,DSL,Bank transfer,3,120.7,68.88,No,2024-09-29,No
+CU0391,54,One year,Fiber optic,Bank transfer,1,65.8,77.88,No,2021-04-04,No
+CU0392,13,One year,DSL,Electronic check,0,86.4,82.35,No,2022-08-04,No
+CU0393,27,Month-to-month,DSL,Credit card,1,82.8,86.7,No,2024-12-08,Yes
+CU0394,44,Month-to-month,DSL,Electronic check,3,109.6,68.76,No,2020-12-11,Yes
+CU0395,52,One year,Fiber optic,Electronic check,1,49.1,85.77,Yes,2024-09-23,No
+CU0396,63,Two year,Fiber optic,Credit card,5,120.6,66.8,Yes,2021-08-27,No
+CU0397,4,Month-to-month,DSL,Electronic check,3,101.3,53.06,No,2023-04-23,Yes
+CU0398,15,Month-to-month,DSL,Bank transfer,1,38.9,88.92,No,2022-12-06,No
+CU0399,21,One year,DSL,Mailed check,0,127.3,81.79,No,2023-12-12,No
+CU0400,23,Month-to-month,No internet,Bank transfer,0,163.2,54.02,No,2024-10-23,No
+CU0401,72,Month-to-month,Fiber optic,Electronic check,2,120.1,90.18,No,2022-01-02,No
+CU0402,56,Two year,No internet,Electronic check,0,134.9,45.02,No,2020-12-26,No
+CU0403,24,One year,Fiber optic,Electronic check,3,88.0,99.32,Yes,2022-06-06,No
+CU0404,70,Month-to-month,Fiber optic,Electronic check,1,26.8,104.57,No,2023-07-09,No
+CU0405,36,Two year,DSL,Mailed check,2,20.5,92.05,Yes,2024-04-24,No
+CU0406,37,Month-to-month,Fiber optic,Credit card,2,93.9,81.78,No,2024-05-01,Yes
+CU0407,32,Two year,Fiber optic,Electronic check,3,64.3,114.51,No,2021-12-14,No
+CU0408,11,Month-to-month,Fiber optic,Bank transfer,2,53.0,89.03,No,2025-05-19,No
+CU0409,68,One year,Fiber optic,Credit card,1,82.8,97.91,No,2020-06-23,No
+CU0410,2,Month-to-month,DSL,Electronic check,1,106.5,78.21,No,2020-09-02,Yes
+CU0411,13,Month-to-month,Fiber optic,Electronic check,1,34.2,89.43,No,2020-02-22,No
+CU0412,17,Two year,DSL,Bank transfer,2,69.3,55.81,No,2025-04-29,No
+CU0413,21,Month-to-month,DSL,Bank transfer,3,137.8,87.43,No,2021-01-13,No
+CU0414,10,Month-to-month,Fiber optic,Electronic check,1,47.4,146.6,Yes,2023-06-17,No
+CU0415,2,Month-to-month,Fiber optic,Mailed check,2,115.4,75.75,Yes,2024-09-03,Yes
+CU0416,49,One year,No internet,Mailed check,1,68.0,45.56,No,2024-05-29,No
+CU0417,70,One year,DSL,Bank transfer,2,104.1,62.18,Yes,2025-06-15,No
+CU0418,9,Two year,DSL,Electronic check,1,123.4,61.26,No,2020-04-22,No
+CU0419,22,Month-to-month,DSL,Electronic check,0,110.9,105.98,No,2022-05-04,No
+CU0420,37,Month-to-month,Fiber optic,Mailed check,2,116.8,69.19,No,2022-11-28,No
+CU0421,67,Month-to-month,Fiber optic,Electronic check,0,44.7,73.57,Yes,2024-01-01,No
+CU0422,50,One year,DSL,Bank transfer,0,124.0,37.08,No,2023-07-31,No
+CU0423,56,Two year,Fiber optic,Bank transfer,1,55.2,67.33,Yes,2023-03-21,No
+CU0424,42,One year,DSL,Electronic check,2,94.1,34.42,No,2021-10-06,No
+CU0425,31,One year,DSL,Bank transfer,2,94.0,85.9,No,2020-08-11,No
+CU0426,15,Month-to-month,DSL,Mailed check,1,102.0,133.59,Yes,2022-06-25,No
+CU0427,63,Two year,Fiber optic,Bank transfer,0,96.8,75.93,Yes,2021-06-29,No
+CU0428,58,Month-to-month,Fiber optic,Credit card,2,55.5,47.33,Yes,2023-03-10,Yes
+CU0429,2,Month-to-month,Fiber optic,Mailed check,2,37.8,103.8,No,2024-07-31,Yes
+CU0430,52,Month-to-month,Fiber optic,Credit card,1,115.5,68.01,No,2023-03-06,Yes
+CU0431,7,Month-to-month,DSL,Bank transfer,1,91.5,100.59,Yes,2023-05-09,No
+CU0432,54,Month-to-month,Fiber optic,Bank transfer,1,125.2,77.8,Yes,2020-03-28,No
+CU0433,60,Month-to-month,Fiber optic,Bank transfer,2,83.4,70.1,No,2023-09-15,Yes
+CU0434,10,Month-to-month,Fiber optic,Electronic check,0,35.8,80.08,Yes,2022-07-11,Yes
+CU0435,32,One year,Fiber optic,Electronic check,1,118.8,100.67,No,2020-09-16,No
+CU0436,9,Month-to-month,DSL,Electronic check,2,72.0,67.0,No,2021-03-25,Yes
+CU0437,41,Month-to-month,Fiber optic,Credit card,0,97.0,73.07,No,2024-06-27,Yes
+CU0438,67,Two year,No internet,Credit card,0,62.3,39.63,No,2025-04-09,No
+CU0439,6,One year,Fiber optic,Credit card,1,142.6,56.02,No,2022-12-02,No
+CU0440,29,Month-to-month,DSL,Credit card,0,54.3,80.73,No,2025-08-12,No
+CU0441,71,Month-to-month,Fiber optic,Bank transfer,2,73.2,44.69,Yes,2021-01-13,Yes
+CU0442,22,Two year,Fiber optic,Mailed check,5,88.8,74.23,Yes,2021-09-21,No
+CU0443,10,Month-to-month,No internet,Electronic check,2,46.8,60.71,No,2025-05-07,No
+CU0444,36,Month-to-month,No internet,Bank transfer,1,96.6,50.67,Yes,2021-01-02,Yes
+CU0445,37,Two year,No internet,Bank transfer,3,141.4,56.99,No,2023-10-16,No
+CU0446,48,Month-to-month,Fiber optic,Credit card,1,67.8,82.57,No,2021-04-05,No
+CU0447,23,One year,Fiber optic,Electronic check,2,98.8,109.73,No,2021-11-26,No
+CU0448,69,One year,DSL,Bank transfer,1,5.0,92.34,No,2022-09-30,No
+CU0449,38,One year,Fiber optic,Mailed check,2,83.6,93.82,No,2022-01-25,Yes
+CU0450,21,Month-to-month,DSL,Bank transfer,0,74.0,92.41,No,2025-01-10,Yes
+CU0451,70,Month-to-month,DSL,Mailed check,0,56.4,88.51,Yes,2025-08-04,No
+CU0452,67,Month-to-month,DSL,Mailed check,0,122.9,62.33,No,2022-11-16,No
+CU0453,36,Month-to-month,DSL,Electronic check,1,73.6,42.43,No,2023-01-07,Yes
+CU0454,2,Two year,DSL,Bank transfer,0,78.8,81.25,No,2020-04-26,No
+CU0455,43,Month-to-month,Fiber optic,Credit card,2,71.8,96.01,No,2021-05-06,No
+CU0456,40,One year,Fiber optic,Mailed check,3,17.9,107.99,Yes,2020-03-24,Yes
+CU0457,11,One year,DSL,Electronic check,4,45.4,51.4,No,2024-12-03,No
+CU0458,46,One year,DSL,Credit card,1,118.6,52.06,No,2021-04-22,No
+CU0459,61,Month-to-month,Fiber optic,Mailed check,3,11.2,94.12,Yes,2021-12-16,Yes
+CU0460,8,Month-to-month,Fiber optic,Electronic check,1,58.2,82.43,No,2024-11-04,No
+CU0461,53,Two year,DSL,Bank transfer,0,71.0,30.51,No,2024-02-06,No
+CU0462,11,One year,DSL,Credit card,1,146.0,80.25,Yes,2023-07-29,No
+CU0463,54,One year,DSL,Mailed check,0,111.9,31.25,No,2020-03-21,No
+CU0464,31,Two year,Fiber optic,Mailed check,0,65.5,63.2,Yes,2023-03-28,No
+CU0465,1,One year,Fiber optic,Electronic check,0,130.7,113.74,No,2023-03-23,No
+CU0466,70,Month-to-month,DSL,Bank transfer,2,59.1,112.15,Yes,2021-10-31,No
+CU0467,12,One year,Fiber optic,Electronic check,0,120.3,57.26,No,2024-04-13,No
+CU0468,43,Month-to-month,DSL,Credit card,1,37.4,64.75,Yes,2025-05-05,No
+CU0469,14,One year,DSL,Bank transfer,1,122.6,72.94,No,2021-06-27,No
+CU0470,68,Two year,Fiber optic,Bank transfer,1,70.8,123.19,Yes,2021-11-26,No
+CU0471,54,Month-to-month,Fiber optic,Electronic check,1,49.0,73.16,No,2021-11-07,Yes
+CU0472,58,Month-to-month,Fiber optic,Electronic check,4,77.4,73.51,No,2024-10-19,No
+CU0473,32,Month-to-month,No internet,Bank transfer,2,94.7,78.07,Yes,2020-06-12,No
+CU0474,34,Two year,DSL,Credit card,1,67.7,63.75,No,2025-02-24,No
+CU0475,46,Month-to-month,Fiber optic,Credit card,3,104.4,99.89,No,2024-06-15,No
+CU0476,57,Month-to-month,No internet,Electronic check,0,64.6,18.0,No,2022-10-12,No
+CU0477,61,Month-to-month,Fiber optic,Electronic check,1,106.7,80.23,No,2023-05-10,Yes
+CU0478,2,Month-to-month,Fiber optic,Mailed check,2,100.5,47.49,Yes,2025-02-21,No
+CU0479,48,Month-to-month,No internet,Electronic check,0,82.9,20.78,No,2024-06-04,No
+CU0480,8,Month-to-month,Fiber optic,Credit card,0,69.6,102.46,No,2021-08-04,No
+CU0481,21,Month-to-month,Fiber optic,Mailed check,1,90.3,82.9,Yes,2020-04-15,Yes
+CU0482,60,Month-to-month,DSL,Electronic check,0,104.3,64.98,No,2023-10-14,Yes
+CU0483,19,Month-to-month,Fiber optic,Bank transfer,2,157.2,67.53,No,2020-11-02,No
+CU0484,58,Month-to-month,DSL,Electronic check,2,117.9,67.15,No,2020-07-03,Yes
+CU0485,34,Month-to-month,Fiber optic,Mailed check,3,119.2,90.62,No,2025-08-24,No
+CU0486,17,One year,Fiber optic,Bank transfer,2,193.1,105.62,No,2022-09-22,No
+CU0487,25,Month-to-month,Fiber optic,Mailed check,1,103.1,26.25,Yes,2023-09-28,Yes
+CU0488,39,Month-to-month,Fiber optic,Electronic check,0,102.0,65.7,No,2021-04-01,No
+CU0489,56,Month-to-month,Fiber optic,Credit card,1,109.6,87.5,Yes,2020-08-01,No
+CU0490,44,Month-to-month,Fiber optic,Bank transfer,1,49.7,81.83,No,2020-05-11,No
+CU0491,68,Month-to-month,No internet,Electronic check,1,69.5,52.87,No,2022-01-14,No
+CU0492,63,Month-to-month,Fiber optic,Electronic check,2,67.3,89.89,No,2020-01-08,Yes
+CU0493,55,Two year,Fiber optic,Electronic check,0,107.7,77.29,Yes,2022-06-01,No
+CU0494,44,Month-to-month,Fiber optic,Mailed check,0,78.9,72.41,Yes,2021-11-12,No
+CU0495,21,Month-to-month,Fiber optic,Bank transfer,0,89.8,78.6,No,2023-01-11,No
+CU0496,30,Month-to-month,Fiber optic,Bank transfer,1,123.1,109.27,No,2023-05-23,No
+CU0497,9,Month-to-month,DSL,Bank transfer,1,115.2,55.9,No,2021-10-09,No
+CU0498,27,Month-to-month,Fiber optic,Credit card,0,79.3,82.62,No,2022-08-13,Yes
+CU0499,67,One year,No internet,Credit card,0,61.6,48.03,No,2020-06-13,No
+CU0500,31,Two year,No internet,Credit card,1,124.7,78.33,Yes,2021-09-25,No
